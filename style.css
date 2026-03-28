@@ -1,0 +1,83 @@
+body {
+    background-color: rgb(255, 94, 0);
+    
+}
+
+.grundgerüst{
+    width: 400px;
+    height: 570px;
+    background-color: black;
+    color: white;
+    border: 3px solid black;
+    border-radius: 15px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 5px;
+}
+
+.output {
+    display: flex;
+    height: 100px;
+    background-color: rgba(255, 255, 255, 0.685);
+    border: 3px solid rgb(255, 94, 0);
+    border-radius: 15px;
+    grid-column: span 4;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    height: 75px;
+    background-color: rgb(100, 100, 100);
+    color: white;
+    cursor: pointer;
+    border: 3px solid rgb(150, 150, 150);
+    border-radius: 15px;
+}
+
+button:hover {
+    background-color: rgb(40, 40, 40);
+}
+
+.operatoren-button:hover{
+    background-color: rgba(4, 0, 255, 0.26);
+}
+
+
+.doppelte-breite-button {
+    height: 75px;
+    background-color: rgb(100, 100, 100);
+    color: white;
+    cursor: pointer;
+    border: 3px solid rgb(150, 150, 150);
+    border-radius: 15px;
+    grid-column: span 2;
+}
+
+.vier-für-einen-button:hover{
+    background-color: rgba(4, 0, 255, 0.26);
+}
+
+.operatoren-button {
+    height: 75px;
+    background-color: rgba(76, 0, 255, 0.582);
+    color: white;
+    cursor: pointer;
+    border: 3px solid rgba(255, 255, 255, 0.603);
+    border-radius: 15px;
+}
+
+.vier-für-einen-button {
+    height: 30px;
+    background-color: rgba(76, 0, 255, 0.582);
+    color: white;
+    cursor: pointer;
+    border: 3px solid rgba(255, 255, 255, 0.603);
+    border-radius: 15px;
+    grid-column: span 4;
+}
+

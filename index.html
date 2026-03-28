@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taschenrechner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grundgerüst"> 
+        <div class="output"> </div>
+
+        <button class="operatoren-button" onclick="readButton(' mod ')" style="height: 30px; grid-column: span 2;">mod</button>
+        <button class="operatoren-button" onclick="delLatest()" style="height: 30px; grid-column: span 2;">del</button>
+
+        <button class="operatoren-button" onclick="clearOutput()">Clear</button>
+        <button class="operatoren-button" onclick="vorzeichen()">+/-</button>
+        <button class="operatoren-button" onclick="readButton(' % ')">%</button>
+        <button class="operatoren-button" onclick="readButton(' / ')">/</button>
+       
+        <button onclick="readButton(7)">7</button>
+        <button onclick="readButton(8)">8</button>
+        <button onclick="readButton(9)">9</button>
+        <button class="operatoren-button" onclick="readButton('x')">x</button>
+
+        <button onclick="readButton(4)">4</button>
+        <button onclick="readButton(5)">5</button>
+        <button onclick="readButton(6)">6</button>
+        <button class="operatoren-button" onclick="readButton(' + ')">+</button>
+
+        <button onclick="readButton(1)">1</button>
+        <button onclick="readButton(2)">2</button>
+        <button onclick="readButton(3)">3</button>
+        <button class="operatoren-button" onclick="readButton(' - ')">-</button>
+
+        <button class="doppelte-breite-button" onclick="readButton(0)">0</button>
+        <button onclick="readButton('.')">.</button>
+        <button class="operatoren-button" onclick="compute()">=</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
